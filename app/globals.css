@@ -64,3 +64,19 @@ body {
 .no-transitions *::after {
   transition: none !important;
 }
+
+/* Invisible scrollbars globally */
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
