@@ -18,7 +18,8 @@ const products: ProductRow[] = [
   {
     name: "Bemereja",
     description: "Curated Ethiopian datasets, corpora, and structured open data.",
-    status: "In progress",
+    status: "Live",
+    href: "https://bemereja.vercel.app",
   },
   {
     name: "Models",
