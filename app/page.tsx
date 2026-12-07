@@ -13,7 +13,7 @@ const products: ProductRow[] = [
     description:
       "Schema-driven Amharic text processing in Rust, WebAssembly, TypeScript, and Python.",
     status: "Live",
-    href: "https://fidel-tools.vercel.app",
+    href: "https://fidel-nlp.vercel.app",
   },
   {
     name: "Bemereja",
